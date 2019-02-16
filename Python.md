@@ -12,12 +12,12 @@ Space Age
 
 # Bob
 
-* You can use ands and ors to replace conditionals, and it’s often much less code
+* You can use `ands` and `ors` to replace conditionals, and it’s often much less code
 
 # Rotational Cipher
 
 * Instead of trying to rotate each character individually in a string, build a translation mapping up front, then use the mapping to translate the string.
-* The mapping can be created using str.maketrans and then str.translate; using zip to build a 1-to-1 mapping is very useful
+* The mapping can be created using `str.maketrans` and then `str.translate`; using `zip` to build a 1-to-1 mapping is very useful
 
 # Acronym
 * 
