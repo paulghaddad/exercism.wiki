@@ -21,5 +21,6 @@ Space Age
 
 # Acronym
 
-* 
+* **TODO: Deep dive into generators: Quick Python p. 122 and Serious Python Ch. 8**, and redo this exercise with a generator.
+
 
